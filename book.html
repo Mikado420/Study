@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英単語 動詞 No.1–174</title>
+<meta name="claude:search" content="英単語帳の動詞174語を、紙面と同じ2段組・赤字と黒字の書き分けで再現した学習ページ。白い紙のページにミニマルフレーズ、見出し語、意味、派生語、Q&Aが並ぶ。画面上の赤シートを上下にずらして赤字を隠し、暗記チェックができる。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 紙の単語帳そのもの。余計な装飾をしない
+   IDEA: 白い紙のページと、上下にずらせる赤シート
+   PICTURE: 青いフレーズ枠、左に見出し語・右に意味の2段組、点線の中央罫
+   COLOUR and TYPE: 紙は常に白、紺の罫と見出し、朱の赤刷り。見出し語はセリフ体
+   LAYOUT: ページを縦に並べる。スマホでも本と同じ2段組を保つ */
+:root{color-scheme:light dark;--desk:light-dark(#e9e4da,#1a1d22);--paper:#fdfdfb;--ink:#1d1d1f;--blue:#1e4fa0;--box:#d6e1f2;--red:#ff2414;--line:#7f97c4;--mute:#666;--se:"Times New Roman",Times,"Liberation Serif",serif;--cn:"Roboto Condensed","Arial Narrow",sans-serif;--cnj:"Roboto Condensed","Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--desk);color:var(--ink);font:15px/1.55 "Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.bar{position:sticky;top:0;z-index:30;background:var(--desk);padding:8px max(3vw,10px);display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid light-dark(#cfc7b8,#333)}
+.bar input,.bar select{font-size:16px;padding:6px 10px;border:1px solid light-dark(#bdb4a3,#444);border-radius:8px;background:light-dark(#fff,#23272e);color:light-dark(#1d1d1f,#e8e8ea);min-height:44px}
+.bar input{flex:1 1 120px;width:0}.bar select{flex:0 1 auto;max-width:34%}
+.bar button{font-size:15px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid #d33;background:light-dark(#fff,#23272e);color:#e0352b;font-weight:700;cursor:pointer}
+.bar button[aria-pressed=true]{background:#e0352b;color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+main{max-width:820px;margin:0 auto;padding:14px 8px 50vh}
+</style>
+<div class="bar">
+  <a href="index.html" style="font-size:15px;font-weight:700;color:var(--blue);text-decoration:none;padding:10px 4px">‹ ホーム</a>
+  <input id="q" type="search" placeholder="検索" aria-label="単語・番号で検索">
+  <select id="pg" aria-label="ページへ移動"></select>
+  <button id="sheet" aria-pressed="false">赤シート</button>
+</div>
+<style>
+.page{position:relative;background:var(--paper);color:var(--ink);margin:0 auto 18px;padding:16px clamp(12px,3.5vw,34px) 14px;box-shadow:0 1px 3px rgba(0,0,0,.18),0 6px 18px rgba(0,0,0,.08);border-radius:2px}
+.page.odd{padding-right:clamp(22px,5vw,46px)}
+.tab{position:absolute;right:0;top:44px;width:clamp(16px,3.4vw,26px);background:var(--blue);color:#fff;font-size:11px;line-height:1.2;text-align:center;padding:5px 0;border-radius:2px 0 0 2px}
+.mph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--ink);padding-bottom:3px;margin-bottom:6px}
+.mph b{font:italic 900 clamp(15px,4vw,19px)/1 "Arial Black",Arial,sans-serif;color:var(--blue);letter-spacing:.05em}
+.mph b::before{content:"";display:inline-block;width:10px;height:14px;border:1.5px solid var(--ink);border-right:0;border-bottom:0;border-radius:8px 0 0 0;margin-right:3px;vertical-align:-3px}
+.mph span{font:700 12px Arial,sans-serif;color:var(--blue)}
+.ph{background:var(--box);display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);margin-bottom:8px}
+.ph>div{padding:3px 8px}
+.ph .ja{border-left:1px dotted var(--blue)}
+.ph .en{font:600 clamp(13px,3.6vw,16.5px)/1.35 var(--cn);padding-left:18px;text-indent:-11px}
+.ph .en::before{content:"□";font-weight:400;font-size:.8em;margin-right:1px}
+.ph .ja{font-size:clamp(12.5px,3.4vw,15px);font-weight:500}
+.ph .r{background:#fff;padding:0 1px}
+.ent{display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);border-bottom:0}
+.ent>div{padding:7px 0}
+.hw{padding-right:8px!important;position:relative}
+.mn{border-left:1px dashed var(--line);padding-left:10px!important}
+.no{display:block;width:fit-content;font:12px var(--se);color:var(--ink);line-height:1}
+.w{display:block;width:fit-content;max-width:100%;font:700 clamp(20px,5.8vw,29px)/1.1 var(--se);overflow-wrap:anywhere}
+.pr{display:block;width:fit-content;color:var(--blue);font:clamp(13.5px,3.7vw,16.5px) var(--se);margin-top:2px}
+.ig{position:absolute;right:8px;display:flex;gap:4px;justify-content:flex-end}
+.ig i{display:inline-flex;align-items:center;justify-content:center;height:19px;font:700 11px/1 sans-serif;font-style:normal;color:var(--blue);border:1.5px solid var(--blue);border-radius:7px;padding:2px 6px 0;background:#fff;box-shadow:1.5px 1.5px 0 var(--blue);white-space:nowrap}
+.ig i.ov{border-radius:10px;box-shadow:none}
+.def{font-weight:700;font-size:clamp(13.5px,3.7vw,16px)}
+.def .r{font-weight:700}
+.ex{margin-top:2px;font-size:clamp(13px,3.6vw,15.5px)}
+.ex div{padding-left:1.1em;text-indent:-1.1em}
+.ex .bl{color:var(--blue);font-size:.88em;font-weight:600}
+.se{font-family:var(--se);font-size:1.08em;font-weight:400}
+.k{color:var(--ink)}
+.cn{font-family:var(--cn);font-weight:600}
+.ex .bl,.qq,.aa{font-family:var(--cnj)}
+.ex .bl{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif}
+.qa .hw,.qa .mn{padding-top:0!important}
+.qq,.aa{color:var(--blue);font-size:clamp(11.5px,3.2vw,13.5px);font-weight:600;line-height:1.4}
+.qq b,.aa b{display:inline-flex;align-items:baseline;background:var(--blue);color:#fff;font:700 .9em/1 Arial,sans-serif;padding:.16em .28em .12em;margin-right:4px;vertical-align:baseline}
+.r{color:var(--red)}
+.u{font-style:italic;text-decoration:underline;text-underline-offset:2px}
+.bx{display:inline-flex;align-items:baseline;justify-content:center;min-width:1.4em;border:1px solid currentColor;font-size:.86em;line-height:1;padding:.18em .12em .14em;margin:0 .3em 0 .1em;font-weight:400;vertical-align:baseline;white-space:nowrap;text-indent:0}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:10px;font-size:12px}
+.foot .n{font:italic 700 16px var(--se);border-right:1.5px solid var(--blue);padding:2px 10px 2px 0}
+.page.odd .foot{flex-direction:row-reverse}.page.odd .foot .n{border-right:0;border-left:1.5px solid var(--blue);padding:2px 0 2px 10px}
+.empty{text-align:center;color:var(--mute);padding:40px 0}
+/* 赤シート：赤(乗算)を重ねると赤刷りが紙と同じ色になって消える */
+#rs{position:fixed;left:0;top:0;width:300px;height:80vh;z-index:20;background:#ff0a0a;mix-blend-mode:multiply;border:2px solid #b00000;border-radius:6px;display:none;touch-action:none;cursor:grab}
+#rs.on{display:block}
+#rs.drag{cursor:grabbing}
+.hint{max-width:820px;margin:0 auto 10px;padding:0 10px;font-size:12.5px;color:light-dark(#6b6459,#9aa)}
+</style>
+<p class="hint">「赤シート」を押すと赤シートが出ます。シートをドラッグすると自由に動かせます。ページのスクロールはシートの外側で行ってください。</p>
+<main id="list"></main>
+<div id="rs" aria-label="赤シート（ドラッグで移動）"></div>
+<script src="js/data.js"></script>
+<script src="js/fmt.js"></script>
+<script>
+{
+const tr=n=>String(n).padStart(2,'0');
+
+const list=document.getElementById('list'),q=document.getElementById('q'),pg=document.getElementById('pg'),btn=document.getElementById('sheet');
+pg.innerHTML='<option value="">ページ</option>'+G.map((g,i)=>`<option value="${i+2}">p.${i+2}（${g[1][0][0]}–${g[1][g[1].length-1][0]}）</option>`).join('');
+
+function tgt(tag,lines){
+  const k=tag.replace(/\(.*\)$/,''),f=re=>lines.findIndex(l=>re.test(l));
+  let i=-1;
+  if(k==='名?')i=f(/^◇.*\{名\}/);
+  else if(k==='形?')i=f(/^◇.*\{形\}/);
+  else if(k==='反?')i=f(/^⇔/);
+  else if(k==='発音?'||k==='アク?')i=f(/^(\{動\})?\[/);
+  else if(k==='同?'||k==='同熟?')i=f(/^①?=/);
+  else if(k==='接続詞にすると?')i=f(/provided/);
+  else if(k==='語法')i=f(/^[◆★]/);
+  return i;
+}
+function entry(e){
+  const x=I[e[0]]||[[]],ic=x[0]||[],lines=e[4]?e[4].split('\n'):[];
+  const groups=new Map();
+  ic.forEach(t=>{const k=tgt(t,lines);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t)});
+  const igs=[...groups].map(([k,ts])=>`<div class="ig" data-t="${k}">${ts.map(t=>`<i${/^(多義|語法)$/.test(t)?' class="ov"':''}>${esc(t)}</i>`).join('')}</div>`).join('');
+  let h=`<div class="ent" data-n="${e[0]}" id="w${e[0]}"><div class="hw"><div class="hwt"><span class="no">${e[0]}</span><span class="w">${esc(e[1])}</span>${e[2]?`<span class="pr">${esc(e[2])}</span>`:''}</div>${igs}</div><div class="mn"><div class="def">${fmt(e[3],'se')}</div>${lines.length?`<div class="ex">${lines.map(exLine).join('')}</div>`:''}</div></div>`;
+  if(x[1])h+=`<div class="ent qa"><div class="hw"><div class="qq"><b>Q</b>${latin(x[1],'cn')}</div></div><div class="mn"><div class="aa"><b>A</b>${latin(x[2],'cn')}</div></div></div>`;
+  return h;
+}
+function layout(){
+  document.querySelectorAll('.ent[data-n]').forEach(ent=>{
+    const hw=ent.querySelector('.hw'),igs=[...hw.querySelectorAll('.ig')];
+    if(!igs.length)return;
+    hw.style.minHeight='';
+    const mn=ent.querySelector('.mn'),exs=mn.querySelectorAll('.ex>div');
+    const base=hw.getBoundingClientRect().top,tr=hw.querySelector('.hwt').getBoundingClientRect();
+    const txtB=tr.bottom-base,txtW=Math.max(...[...hw.querySelectorAll('.hwt>span')].map(s=>s.getBoundingClientRect().right))-hw.getBoundingClientRect().left;
+    const room=hw.clientWidth-8;
+    const items=igs.map(g=>{const t=+g.dataset.t,el=t<0?mn.querySelector('.def'):(exs[t]||mn.querySelector('.def'));
+      const r=el.getBoundingClientRect(),lh=parseFloat(getComputedStyle(el).lineHeight)||22;
+      return {g,y:r.top-base+(lh-g.offsetHeight)/2}}).sort((a,b)=>a.y-b.y);
+    let prev=-1e9,maxB=0;
+    for(const it of items){
+      let y=Math.max(it.y,prev+1);
+      if(y<txtB&&it.g.offsetWidth+txtW+6>room)y=Math.max(y,txtB+3);
+      it.g.style.top=y+'px';prev=y+it.g.offsetHeight;maxB=Math.max(maxB,prev);
+    }
+    const pad=parseFloat(getComputedStyle(hw).paddingBottom)||0;
+    if(maxB+pad>hw.offsetHeight)hw.style.minHeight=(maxB+pad)+'px';
+  });
+}
+function render(term){
+  const t=term.trim().toLowerCase();
+  let html='';
+  G.forEach(([ph,ents],i)=>{
+    const p=i+2,odd=p%2===1;
+    const hit=!t?ents:ents.filter(e=>String(e[0])===t||e[1].toLowerCase().includes(t)||plain(e[3]).includes(t));
+    if(!hit.length)return;
+    html+=`<section class="page${odd?' odd':''}" id="p${p}">${odd?'<div class="tab">1<br>(1)<br>動</div>':''}<div class="mph"><b>MINIMAL PHRASES</b><span>Tr. 1-${tr(p)}</span></div><div class="ph">${ph.map(x=>`<div class="en">${fmt(x[0])}</div><div class="ja">${fmt(x[1])}</div>`).join('')}</div>${hit.map(entry).join('')}<div class="foot"><span class="n">${p}</span>${odd?'<span>(1)動詞</span>':'<span></span>'}</div></section>`;
+  });
+  list.innerHTML=html||'<p class="empty">見つかりませんでした</p>';
+  layout();
+}
+render('');
+q.addEventListener('input',()=>{render(q.value);pg.value=''});
+pg.addEventListener('change',()=>{if(!pg.value)return;if(q.value){q.value='';render('')}const el=document.getElementById('p'+pg.value);if(el)el.scrollIntoView({block:'start'})});
+
+/* 赤シート：一定サイズで自由に移動 */
+const rs=document.getElementById('rs');
+let sx=null,sy=null;
+function size(){
+  const mn=document.querySelector('.ent .mn'),bar=document.querySelector('.bar');
+  const r=mn?mn.getBoundingClientRect():null;
+  const w=r?r.width+14:Math.min(innerWidth*.6,520);
+  const h=innerHeight-(bar?bar.offsetHeight:0)-6;
+  rs.style.width=w+'px';rs.style.height=h+'px';
+  return {w,h,x:r?r.left-8:(innerWidth-w)/2,y:(bar?bar.offsetHeight:0)+3};
+}
+function place(){
+  const s=size();
+  if(sx===null){sx=s.x;sy=s.y}
+  sx=Math.max(-s.w+40,Math.min(innerWidth-40,sx));sy=Math.max(-s.h+40,Math.min(innerHeight-40,sy));
+  rs.style.transform=`translate(${sx}px,${sy}px)`;
+}
+function setSheet(on){rs.classList.toggle('on',on);btn.setAttribute('aria-pressed',on);place();try{localStorage.setItem('redsheet2',on?'1':'0')}catch(e){}}
+btn.addEventListener('click',()=>setSheet(!rs.classList.contains('on')));
+let drag=null;
+rs.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,sx,sy};rs.classList.add('drag');rs.setPointerCapture(e.pointerId);e.preventDefault()});
+rs.addEventListener('pointermove',e=>{if(!drag)return;sx=drag.sx+(e.clientX-drag.x);sy=drag.sy+(e.clientY-drag.y);place()});
+const end=()=>{if(!drag)return;drag=null;rs.classList.remove('drag');try{localStorage.setItem('redsheetPos3',JSON.stringify([sx/innerWidth,sy/innerHeight]))}catch(e){}};
+rs.addEventListener('pointerup',end);rs.addEventListener('pointercancel',end);
+addEventListener('resize',()=>{place();layout()});
+try{const p=JSON.parse(localStorage.getItem('redsheetPos3')||'null');if(p){sx=p[0]*innerWidth;sy=p[1]*innerHeight}if(localStorage.getItem('redsheet2')==='1')setSheet(true)}catch(e){}
+try{document.fonts.ready.then(layout)}catch(e){}
+}
+</script>
+</body>
+</html>
