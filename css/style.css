@@ -51,7 +51,6 @@ button{cursor:pointer}
 .card .pr{font:18px var(--se);color:var(--blue)}
 .card .phen{font:600 19px/1.4 var(--cn);color:var(--mu)}
 .card .phja{font-size:18px;font-weight:700;line-height:1.5}
-.card .hint{margin-top:10px;font-size:13px;color:var(--faint);border-top:1px dashed var(--blue-2);padding-top:12px;width:85%}
 .card .q{font-size:18px;font-weight:700;line-height:1.5}
 .card.back{justify-content:flex-start;text-align:left;align-items:stretch;cursor:default}
 .ans-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
@@ -95,6 +94,8 @@ h2{margin:0;font-size:15px;font-weight:700}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
 .cal span{aspect-ratio:1;border-radius:5px;background:var(--line);display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--faint)}
 .cal span.x{background:transparent}
+.cal span.dow{aspect-ratio:auto;background:transparent;font-size:11px;font-weight:700;color:var(--mu)}
+.cal span.dow:first-child{color:#c2453b}.cal span.dow:nth-child(7){color:var(--blue)}
 .cal span.l1{background:var(--blue-2)}.cal span.l2{background:#4f7fc9;color:#fff}.cal span.l3{background:var(--blue);color:var(--card)}
 .cal span.today{outline:2px solid var(--orange)}
 .acc{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;align-items:center;gap:8px;font-size:13px}
@@ -103,16 +104,8 @@ h2{margin:0;font-size:15px;font-weight:700}
 .badges div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11.5px;color:var(--mu);text-align:center}
 .pill{align-self:flex-start;font-size:13px;padding:5px 10px;border-radius:14px;font-weight:700}
 .pill.ok{background:var(--blue-soft);color:var(--blue)}.pill.ng{background:var(--orange-soft);color:#a85a10}
-.zk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.zk button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 4px;display:flex;flex-direction:column;align-items:center;gap:0}
-.zk button .w{font:700 15px var(--se)}
-.zk button .n{font-size:10.5px;color:var(--faint)}
-.zk button:disabled{background:var(--bg);cursor:default}
-.zk button:disabled .w{color:var(--faint);font-family:var(--ja);font-size:13px}
 .field{display:flex;flex-direction:column;gap:6px;font-size:14px}
 .field input,.field select{height:46px;border:1px solid var(--blue-2);border-radius:10px;padding:0 10px;background:var(--card);font-size:16px}
 .check{display:flex;align-items:center;gap:10px;font-size:15px;min-height:44px}
 .check input{width:22px;height:22px}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.4);display:flex;align-items:flex-end;justify-content:center;z-index:50}
-.modal .sheet{background:var(--card);width:100%;max-width:520px;max-height:85dvh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom) + 18px);display:flex;flex-direction:column;gap:12px}
 .empty{text-align:center;color:var(--mu);padding:20px 0}
